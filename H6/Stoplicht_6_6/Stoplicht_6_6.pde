@@ -2,7 +2,7 @@ void setup() {
   size(240, 500);
   background(235);
 
-  int stand = 3;
+  int stand = 0;
   boolean roodAan;
   boolean oranjeAan;
   boolean groenAan;
