@@ -1,11 +1,9 @@
-void setup() {
-  int seconden = 100000000;
-  int uren = seconden / 3600;
-  int dagen = seconden / 86400;
-  int jaren = seconden / 31536000;
+int seconden = 10000000;
+int uren = seconden /60;
+int dagen = uren / 24;
+int jaren = dagen / 365;
 
-  println("Seconden: " + seconden);
-  println("Uren: " + uren);
-  println("Dagen: " + dagen);
-  println("Jaren: " + jaren);
-}
+println("seconden = " + seconden);
+println("uren = " + uren);
+println("dagen = " + dagen);
+println("jaren = " + jaren);

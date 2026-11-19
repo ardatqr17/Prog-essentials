@@ -1,10 +1,8 @@
-int x = 100;
-int y = 100;
-int breedte = 200;
-int hoogte = 200;
+size(500, 500);
 
-void setup() {
-  size(400, 400);
-  background(255);
-  rect(x, y, breedte, hoogte);
-}
+int x1 = 200;
+int y1 = 200;
+int x2 = 100;
+int y2 = 100;
+
+rect(x1, y1, x2, y2);

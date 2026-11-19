@@ -1,15 +1,10 @@
-void setup() {
-  int score = 90;
+int score = 10;
 
-  score += 10;
-  println(" += 10 = " + score);
+score *= 10;
+println(score);
 
-  score -= 5;
-  println(" -= 5 = " + score);
+score /= 5;
+println(score);
 
-  score *= 2;
-  println(" *= 2 = " + score);
-
-  score /= 5;
-  println(" /= 5 = " + score);
-}
+score -= 10;
+println(score);
