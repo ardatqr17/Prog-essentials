@@ -1,7 +1,7 @@
-int cijfer = 4;
+float cijfer = 7.5;
 
-if (cijfer >= 5) {
-  println("voldoende");
+if (cijfer >= 5.5) {
+  println("Voldoende");
 } else {
-  println("onvoldoende");
+  println("Onvoldoende");
 }
