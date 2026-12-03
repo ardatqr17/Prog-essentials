@@ -1,32 +1,51 @@
-int x = 200;
-int y = 200;
+size(1200, 600);
+background(255, 255, 255);
+textAlign(CENTER); // Zorgt dat de tekst netjes onder het midden van elk gezicht staat
+textSize(16);
 
-String naam = "Bob";
-void setup() {
-  size(500, 500);
-  background(255);
+// Startpositie eerste gezicht
+int x = 250; 
+int y = 300;
+String naam;
 
-  tekenGezicht();
-  tekenTekst();
 
-  x += 200;
-  tekenGezicht();
-  tekenTekst();
-}
+naam = "Bob";
+fill(255, 255, 255); 
+ellipse(x, y, 300, 300);
+fill(0, 0, 0);    
+ellipse(x - 60, y - 30, 25, 25);  
+ellipse(x + 60, y - 30, 25, 25);  
+noFill();
+arc(x, y + 30, 120, 90, 0.2 * PI, 0.8 * PI); 
+fill(0); // Tekstkleur zwart
+text("Ik ben " + naam + " en ik sta op x " + x + " en y " + y, x, y + 180);
 
-void tekenGezicht() {
-  ellipse(x, y, 100, 100);
+// Positie aanpassen met korte notatie voor tweede gezicht
+x += 350; 
 
-  ellipse(x - 14, y - 5, 14, 14);
-  ellipse(x + 14, y - 5, 14, 14);
 
-  noFill();
-  arc(x, y + 14, 14, 14, 0, PI);
-}
+naam = "Fien";
+fill(255, 255, 255); 
+ellipse(x, y, 300, 300);
+fill(0, 0, 0);    
+ellipse(x - 60, y - 30, 25, 25);  
+ellipse(x + 60, y - 30, 25, 25);  
+noFill();
+arc(x, y + 30, 120, 90, 0.2 * PI, 0.8 * PI); 
+fill(0);
+text("Ik ben " + naam + " en ik sta op x " + x + " en y " + y, x, y + 180);
 
-void tekenTekst() {
-  fill(0,0,0);
-  noFill();
-  text("Ik ben " + naam + " ik sta op x " + x + " en y " + y,
-       x - 75, y + 75);
-}
+// Positie aanpassen met korte notatie voor derde gezicht
+x += 350; 
+
+
+naam = "Sem";
+fill(255, 255, 255); 
+ellipse(x, y, 300, 300);
+fill(0, 0, 0);    
+ellipse(x - 60, y - 30, 25, 25);  
+ellipse(x + 60, y - 30, 25, 25);  
+noFill();
+arc(x, y + 30, 120, 90, 0.2 * PI, 0.8 * PI); 
+fill(0);
+text("Ik ben " + naam + " en ik sta op x " + x + " en y " + y, x, y + 180);
